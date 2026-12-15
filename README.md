@@ -1,62 +1,11 @@
 <div align="center">
 
 # Hi 👋, I'm Sudarshan Kotakonda
-
-
-
-<div class="animated-heading">
-    <div class="text-slider">
-        <div>Artificial Intelligence and Machine Learning Graduate</div>
-        <div>Aspiring Data Analyst</div>
-        <div>Data Science Enthusiast</div>
-    </div>
-</div>
-
-<style>
-.animated-heading {
-    height: 45px;
-    overflow: hidden;
-    font-family: Arial, sans-serif;
-    font-size: 24px;
-    font-weight: bold;
-    color: #0891B2;
-}
-
-.text-slider div {
-    height: 45px;
-    line-height: 45px;
-    white-space: nowrap;
-    animation: slide 9s infinite ease-in-out;
-}
-
-.text-slider div:nth-child(2) {
-    animation-delay: 3s;
-}
-
-.text-slider div:nth-child(3) {
-    animation-delay: 6s;
-}
-
-@keyframes slide {
-    0%, 25% {
-        transform: translateY(0);
-    }
-    33%, 58% {
-        transform: translateY(-45px);
-    }
-    66%, 91% {
-        transform: translateY(-90px);
-    }
-    100% {
-        transform: translateY(0);
-    }
-}
-</style>
+### Artificial Intelligence and Machine Learning Graduate | Aspiring Data Analyst | Data Science Enthusiast
 
 🎓 B.Tech Graduate in Artificial Intelligence and Machine Learning.
 
 I'm an aspiring Data Analyst and Data Science professional with hands-on experience in Python, SQL, Power BI, Excel, and Machine Learning.
-
 I enjoy working with data, discovering meaningful insights, building interactive dashboards, and developing machine learning solutions to solve real-world problems.
 
 </div>

@@ -147,7 +147,7 @@ Sree Venkateswara College of Engineering, Nellore
 ## 🤝 Connect With Me
 
 - 📧 Email: ksudarshan200429@gmail.com
-- 💼 LinkedIn: Kotakonda Sudarshan
+- 💼 LinkedIn: [KotakondaSudarshan](https://linkedin.com/in/kotakondasudarshan)
 - 🐙 GitHub: [kotakondaSudarshan](https://github.com/kotakondaSudarshan)
 
 ---

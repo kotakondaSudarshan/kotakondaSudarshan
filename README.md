@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi 👋, I'm Sudarshan Kotakonda
-### Artificial Intelligence and Machine Learning Graduate | Aspiring Data Analyst | Data Science Enthusiast
+### Artificial Intelligence and Machine Learning Graduate | Aspiring Data Analyst | Data Science Enthusias
 
 🎓 B.Tech Graduate in Artificial Intelligence and Machine Learning.
 

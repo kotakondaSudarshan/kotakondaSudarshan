@@ -63,7 +63,7 @@ I enjoy working with data, discovering meaningful insights, building interactive
 </p>
 <p>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style= for-the-badge&logo=mysql&logoColor=white" />
+  
 </p>
 
 

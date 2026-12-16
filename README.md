@@ -24,11 +24,7 @@ I enjoy working with data, discovering meaningful insights, building interactive
 ---
 
 ## 🛠️ Languages and Tools
-
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
-</p>
-<p>
   <img src="https://img.shields.io/badge/Data_Science-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
